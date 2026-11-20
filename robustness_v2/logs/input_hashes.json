@@ -1,0 +1,35 @@
+{
+  "t0": {
+    "C:\\Projects\\core-data\\flood-recovery-sindh\\data\\processed\\did_panel.parquet": "630d25a89d4bf7d4d3a8be5a1b6e11e57db8e1c0497961bf67478e24f15f8ea4",
+    "C:\\Projects\\core-data\\flood-recovery-sindh\\data\\processed\\master_dataset.parquet": "d891c55f40952d34dc9634be1d9f4f2fb35adf02484d9b0268b7dd9c516d08ff",
+    "C:\\Projects\\core-data\\flood-recovery-sindh\\results\\tables\\day13_eventstudy_ndvi.csv": "c986da61caf438f62d9a68e3640451e12c3e4cbcbcec6e8863e6456f45a9dcec",
+    "C:\\Projects\\core-data\\flood-recovery-sindh\\results\\tables\\day13_eventstudy_evi.csv": "14d900cdde92b6d2195731b402ec483374085b5fe090c7f4fa1e4eee5fa09ce0"
+  },
+  "extra_lead_trajectories": {
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Badin.parquet": "d97db005b63af6c1ff9906c9406a2917b0808df8e38ca2eda4a6c5f188ad903f",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Dadu.parquet": "7adc89dfea32ccf29b4789cc2611cc16c5296c73eca3d08fe6690f9e622dd045",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Ghotki.parquet": "f684cb3b6cbf6393758dcc931bb4fe2d4ebac34c83eae1ea89b6162121c6f674",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Hyderabad.parquet": "9c5f4000d75176d2a30821338e027421fd791a05539d1500afb5da48facfd503",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Jacobabad.parquet": "4efa72be6c7a9a7ec99f3b0a4c8c8695b1b9dfc5c20d930368d3f9faee4bd27b",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Jamshoro.parquet": "71627654225264410c83e6390509867915ffb110fe2fdd542fb10683d1199eb7",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Kashmore.parquet": "1886f693e1528418165a72333a6381ea2bfe1458617b2958d7ec20fafac2a707",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Khairpur.parquet": "a3bba6d6aab921677ba19ac53426939e858bc6bb6fa22b1eae7fd4bb1d553f19",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Larkana.parquet": "203d3da431fdf440d87245a17392824e22946ef35a74ea31d1dd4567c674d1df",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Malir.parquet": "59caa65e6a41d862a691a49bb68d30f9a677bb21e674af767fb6ecccb208d828",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Matiari.parquet": "ad929068dd92e66507d05707133e4618210e9a15c41e221aa54fb603f8effcf2",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Mirphurkhas.parquet": "96e205a0c08a8e5cba2e2d209484f02b89b70c245d9c0e10cf619f36ad443ddf",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Mithi.parquet": "220bb65f76bd7e3a4fe6fd3c03f09aae02edd6ce7c71abf60a6232fca3bfc2e2",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Naushahro_Firoz.parquet": "1f615badbeff7b69be1311a53349dee53f60c974ef0322c223923bb0d1e075c6",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Nawab_Shah.parquet": "50ef25dbcce567a4682d44ae45ab74aa218494ecbe6a11dea571b1eb965061eb",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Sanghar.parquet": "cddffe0fc2780ae385d5ecfdba83c56cfb878078eef2d668abef63e25d7a4761",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Shikarpur.parquet": "270e4b25cb05bccd6a8d34b34d83c3d44a3519fff3edd7d3d455d6404a4a171b",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Sukkur.parquet": "782324e60e42cb0955d28f9c06823a5239a4373da606b3a1291b2e4c81eca7e8",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Tando_Allahyar.parquet": "8c07de0e052a2c5a5c835aaa4a58acf6acb8fc030b37bd1821abcf92074dd103",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Tando_M._Khan.parquet": "9b3063ee8bb67ccb1d2aafb3271019e87c77c5311113993de4e0de57a303e2e2",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Thatta.parquet": "b6db6a9fec59e13b9705268f91a8142a42e8af3c9ac430358fec53a4aeb7edbe",
+    "C:\\Projects\\flood-recovery-sindh\\data\\processed\\trajectories\\trajectory_Umerkot.parquet": "226078bef9844c7091e72fb655adcab542fae1cad171c81b5c64e77623604054"
+  },
+  "cell_centroids": {
+    "C:\\Projects\\core-data\\flood-recovery-sindh\\data\\processed\\analysis_grid.gpkg": "4f094e36e0afa5ee2d09677965871abe55d49c4ae8bbe226ddb0e7e3c8e7b088"
+  }
+}

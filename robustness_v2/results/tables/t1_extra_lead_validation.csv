@@ -1,0 +1,5 @@
+season,var,n_cells,max_abs_diff,share_within_1e-6
+Kharif_2021,ndvi_anom,174894,0.0,1.0
+Kharif_2021,evi_anom,174894,0.0,1.0
+Rabi_2021-22,ndvi_anom,174894,0.0,1.0
+Rabi_2021-22,evi_anom,174894,0.0,1.0
